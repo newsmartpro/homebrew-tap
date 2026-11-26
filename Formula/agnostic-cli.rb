@@ -1,8 +1,8 @@
 class AgnosticCli < Formula
   desc "Official Agnostic CLI for backend-mediated local workspace development"
   homepage "https://www.npmjs.com/package/@nsp-labs/agnostic-cli"
-  url "https://registry.npmjs.org/@nsp-labs/agnostic-cli/-/agnostic-cli-0.20.0.tgz"
-  sha256 "d8967f175900510002ed58cd198f037a41b9bb69f0cbceb2b9f47860bda29816"
+  url "https://registry.npmjs.org/@nsp-labs/agnostic-cli/-/agnostic-cli-0.22.0.tgz"
+  sha256 "ae4c6eac024500ba4c720dd1fe745bc9c06cac703c882a00ce7cd65968ada536"
   license "ISC"
 
   depends_on "node"
